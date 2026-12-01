@@ -1,8 +1,9 @@
 # .github/FUNDING.yml
 # Account-wide GitHub Sponsor configuration for philgear
 # Studio Store (Stripe & PayPal commercial licensing, written reviews, grants & invoicing),
-# plus voluntary open-source R&D support via PayPal and Venmo.
+# plus voluntary open-source R&D support via Stripe, PayPal, and Venmo.
 custom:
   - https://philgear.dev/store
+  - https://buy.stripe.com/00w8wO66mbRVgd92aq1oI00
   - https://www.paypal.com/donate/?hosted_button_id=UZRCA43ELSJRE
   - https://venmo.com/philgear
